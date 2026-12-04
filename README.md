@@ -39,7 +39,7 @@ AI-Agent是一个基于Java开发的智能代理系统，集成了多种实用�
            ```yml
            spring:
                application:
-                  name: yu-image-search-mcp-server
+                  name: image-search-mcp-server
                profiles:
                   active: sse
            server:
